@@ -37,3 +37,6 @@ Path tracing:
 3. store path in reference image I
 4. check for collisions at image I (leading to possible stroke end)
 
+Light
+
+Stroke rendering
