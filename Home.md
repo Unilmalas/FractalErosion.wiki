@@ -29,3 +29,10 @@ Starting from terrain data (DEM) the first step is a local approximation: gradie
          lastmin = dh[i];
        }
      }`
+
+Path tracing:
+1. deterrmine seed points at hierarchy h
+2. stroke path along the steepest slope: x'=grad(h(x(t))
+3. store path in reference image I
+4. check for collisions at image I (leading to possible stroke end)
+
