@@ -28,7 +28,8 @@ Starting from terrain data (DEM) the first step is a local approximation: gradie
          if(Math.abs(dh[i]) < lastmin) {
          lastmin = dh[i];
        }
-     }`
+     }
+`
 
 Path tracing:
 1. deterrmine seed points at hierarchy h
