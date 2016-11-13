@@ -13,10 +13,10 @@ With this little project I would like to create the rendering of a realistic-loo
 Starting from terrain data (DEM) the first step is a local approximation: gradient g = (p, q) on height field h(x, y): (p, q) = (dh/dx, dh/dy).
 
 Path tracing:
-1. deterrmine seed points at hierarchy h
-2. stroke path along the steepest slope: x'=grad(h(x(t))
-3. store path in reference image I
-4. check for collisions at image I (leading to possible stroke end)
+* deterrmine seed points at hierarchy h
+* stroke path along the steepest slope: x'=grad(h(x(t))
+* store path in reference image I
+* check for collisions at image I (leading to possible stroke end)
 
 Light
 
