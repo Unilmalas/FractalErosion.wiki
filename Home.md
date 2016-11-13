@@ -13,11 +13,14 @@ With this little project I would like to create the rendering of a realistic-loo
 Starting from terrain data (DEM) the first step is a local approximation: gradient g = (p, q) on height field h(x, y): (p, q) = (dh/dx, dh/dy).
 
 Path tracing:
-* deterrmine seed points at hierarchy h
+* determine seed points at hierarchy h
 * stroke path along the steepest slope: x'=grad(h(x(t))
 * store path in reference image I
 * check for collisions at image I (leading to possible stroke end)
 
-Light
+use Bezier to render higher-order-strokes into image storage - will need to do this while working through the stroke hierarchy to detect collisions of lower- and higher-hierarchy-strokes
 
-Stroke rendering
+Light: higher-hierarchy strokes traced first. For layer i with threshold ti: i<j: ti>=tj N . L < ti (N...normal, L...light direction); lamda n = ( light_max - light_min) / (n+1) ti = light_max - lamda i
+
+Stroke rendering: extrusion of point P: P0 = P +- 1/2 N (V . W), then path perturbation
+
