@@ -3,8 +3,8 @@
 With this little project I would like to create the rendering of a realistic-looking landscape.
 
 * Creation of a fractal base landscape (random midpoint displacement). This is completed.
-* Erosion of the landscape to gain more realism. I have implemented an erosion model but I am still not entirely satisfied with the results.
-* Rendering of the landscape via direction-of-descend strokes (Buchin et al.) - draft coding started, much has to be done here yet...
+* Erosion of the landscape to gain more realism. I have tried a simpler droplet erosion and a more complex hydraulic model. Finally quite satisfied with an adapted droplet erosion model: faster and somewhat realistic-looking
+* Rendering of the landscape via direction-of-descend strokes (Buchin et al.) - draft coding started, still a lot to do here
 
 ## Direction-of-Descend Strokes
 
@@ -18,7 +18,7 @@ Path tracing:
 * store path in reference image I
 * check for collisions at image I (leading to possible stroke end)
 
-use Bezier to render higher-order-strokes into image storage - will need to do this while working through the stroke hierarchy to detect collisions of lower- and higher-hierarchy-strokes
+use Bezier to render higher-order-strokes into image storage - will need to do this while working through the stroke hierarchy to detect collisions of lower- and higher-hierarchy-strokes (see bezier01.html and terrstroke01.html for some tests)
 
 Light: higher-hierarchy strokes traced first. For layer i with threshold ti: i<j: ti>=tj N . L < ti (N...normal, L...light direction); lamda n = ( light_max - light_min) / (n+1) ti = light_max - lamda i
 
