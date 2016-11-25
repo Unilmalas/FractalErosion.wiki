@@ -18,9 +18,9 @@ Path tracing:
 * store path in reference image I
 * check for collisions at image I (leading to possible stroke end)
 
-use Bezier to render higher-order-strokes into image storage - will need to do this while working through the stroke hierarchy to detect collisions of lower- and higher-hierarchy-strokes (see bezier01.html and terrstroke01.html for some tests)
+use 2nd order Bezier to render higher-order-strokes into image storage - will need to do this while working through the stroke hierarchy to detect collisions of lower- and higher-hierarchy-strokes (see bezier01.html and terrstroke01.html for some tests) - this is now working.
 
 Light: higher-hierarchy strokes traced first. For layer i with threshold ti: i<j: ti>=tj N . L < ti (N...normal, L...light direction); lamda n = ( light_max - light_min) / (n+1) ti = light_max - lamda i
 
-Stroke rendering: extrusion of point P: P0 = P +- 1/2 N (V . W), then path perturbation
+Stroke rendering: extrusion of point P: P0 = P +- 1/2 N (V . W), then path perturbation - next step, based on M.  P.  Salisbury,  S.  E.  Anderson,  R.  Barzel,  and D. H. Salesin.  Interactive pen-and-ink illustration. In Proc. of SIGGRAPH ’94, pages 101–108, 1994. 
 
