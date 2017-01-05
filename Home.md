@@ -4,7 +4,7 @@ With this little project I would like to create the rendering of a realistic-loo
 
 * Creation of a fractal base landscape (random midpoint displacement). This is completed.
 * Erosion of the landscape to gain more realism. I have tried a simpler droplet erosion and a more complex hydraulic model. Finally quite satisfied with an adapted droplet erosion model: faster and somewhat realistic-looking
-* Rendering of the landscape via direction-of-descend strokes (Buchin et al.) - draft coding started, still a lot to do here
+* Rendering of the landscape via direction-of-descend strokes (Buchin et al.) - more or less done
 
 ## Direction-of-Descend Strokes
 
