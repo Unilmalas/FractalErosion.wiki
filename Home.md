@@ -10,6 +10,9 @@ With this little project I would like to create the rendering of a realistic-loo
 
 Raindrops hit the soil, a small portion is excavated and starts sliding downhill, depositing a bit along the way till the soil/water-droplet is completely deposited or hits a depression.
 
+The drop hits the ground and digs out a bit of soil:
+![](https://github.com/Unilmalas/FractalErosion/blob/master/drop%20notes%200.jpg)
+
 ## Direction-of-Descend Strokes
 
 (from K. Buchin et al.)
