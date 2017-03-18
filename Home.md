@@ -16,6 +16,9 @@ Raindrops hit the soil, a small portion is excavated and starts sliding downhill
 
 Starting from terrain data (DEM) the first step is a local approximation: gradient g = (p, q) on height field h(x, y): (p, q) = (dh/dx, dh/dy).
 
+The very first version of strokes:
+![](https://github.com/Unilmalas/FractalErosion/blob/master/1st%20stroke%20tst.png)
+
 Path tracing:
 * determine seed points at hierarchy h
 * stroke path along the steepest slope: x'=grad(h(x(t))
