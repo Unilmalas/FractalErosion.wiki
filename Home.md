@@ -6,6 +6,10 @@ With this little project I would like to create the rendering of a realistic-loo
 * Erosion of the landscape to gain more realism. I have tried a simpler droplet erosion and a more complex hydraulic model. Finally quite satisfied with an adapted droplet erosion model: faster and somewhat realistic-looking
 * Rendering of the landscape via direction-of-descend strokes (Buchin et al.) - more or less done
 
+## Droplet Erosion
+
+Raindrops hit the soil, a small portion is excavated and starts sliding downhill, depositing a bit along the way till the soil/water-droplet is completely deposited or hits a depression.
+
 ## Direction-of-Descend Strokes
 
 (from K. Buchin et al.)
