@@ -13,9 +13,15 @@ Raindrops hit the soil, a small portion is excavated and starts sliding downhill
 The drop hits the ground and digs out a bit of soil:
 ![](https://github.com/Unilmalas/FractalErosion/blob/master/drop%20notes%200.jpg)
 
+The droplet then slides down the steepest gradient and deposits material along the way:
+https://github.com/Unilmalas/FractalErosion/blob/master/drop%20notes%201.jpg
+
 ## Direction-of-Descend Strokes
 
 (from K. Buchin et al.)
+
+Short overview of the entire stroke drawing process:
+https://github.com/Unilmalas/FractalErosion/blob/master/strokes%20notes%200.jpg
 
 Starting from terrain data (DEM) the first step is a local approximation: gradient g = (p, q) on height field h(x, y): (p, q) = (dh/dx, dh/dy).
 
