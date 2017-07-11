@@ -16,6 +16,12 @@ The drop hits the ground and digs out a bit of soil:
 The droplet then slides down the steepest gradient and deposits material along the way:
 ![](https://github.com/Unilmalas/FractalErosion/blob/master/drop%20notes%201.jpg)
 
+## Iterative Erosion
+
+Faster erosion model: split terrain into 2x2-patches, find highest and lowest patch, erode highest and deposit to lowest patch. Split the 2x2 again into smaller 2x2-patches (going from 4 total to 16) and erode/deposit on each 2x2 of the smaller grid. Rinse and repeat.
+
+This is very fast and develops nice erosion features.
+
 ## Direction-of-Descend Strokes
 
 (from K. Buchin et al.)
