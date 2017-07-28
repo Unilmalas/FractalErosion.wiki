@@ -18,9 +18,16 @@ The droplet then slides down the steepest gradient and deposits material along t
 
 ## Iterative Erosion
 
-Faster erosion model: split terrain into 2x2-patches, find highest and lowest patch, erode highest and deposit to lowest patch. Split the 2x2 again into smaller 2x2-patches (going from 4 total to 16) and erode/deposit on each 2x2 of the smaller grid. Rinse and repeat.
+Droplet erosion turns out to be quite slow, in addition I am not really impressed by the results (and it did require a lot of parameter tweaking). This iterative model is much rougher, yet surprisingly realistic and very fast. The algorithm is quite simple:
 
-This is very fast and develops nice erosion features.
+* split terrain into 2x2-patches (i.e. 1/2 the length of the entire terrain for the first iteration)
+* find highest and lowest patch (I currently use the average of the four corners, might add the midpoint later)
+* erode highest and deposit to lowest patch
+* split the 2x2 again into smaller 2x2-patches (going from 4 total to 16) and erode/deposit on each 2x2 of the smaller grid
+* I increase the eroded/deposited mass with each iteration. I found this creates interesting smaller-scale features.
+* Rinse and repeat
+
+This is very fast and develops nice erosion features. I did expect some artefacts at the the limits but the increased erosion at smaller squares seems to entirely remove this.
 
 ## Direction-of-Descend Strokes
 
