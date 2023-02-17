@@ -56,3 +56,8 @@ For now just light and dark:
 
 Stroke rendering: extrusion of point P: P0 = P +- 1/2 N (V . W), then path perturbation - next step, based on M.  P.  Salisbury,  S.  E.  Anderson,  R.  Barzel,  and D. H. Salesin.  Interactive pen-and-ink illustration. In Proc. of SIGGRAPH ’94, pages 101–108, 1994. 
 
+## Neural Net Erosion
+
+I have trained a very simple neural network on 2 x 2 erosion patterns (see Python script). Applying the trained network to a terrain model yields very nice results - and just with one pass, i.e. very fast.
+
+
