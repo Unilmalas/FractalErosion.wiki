@@ -60,4 +60,9 @@ Stroke rendering: extrusion of point P: P0 = P +- 1/2 N (V . W), then path pertu
 
 I have trained a very simple neural network on 2 x 2 erosion patterns (see Python script). Applying the trained network to a terrain model yields very nice results - and just with one pass, i.e. very fast.
 
+The terrain pre NN erosion:
+![](https://github.com/Unilmalas/FractalErosion/blob/master/terrain%20pre%20NN%20erosion.png)
+
+The terrain post NN erosion (pending some cleanup handling of the outer edges):
+![](https://github.com/Unilmalas/FractalErosion/blob/master/terrain%20post%20NN%20erosion.png)
 
