@@ -55,7 +55,7 @@ For now just light and dark:
 ![](https://github.com/Unilmalas/FractalErosion/blob/master/stokes%20Nov16.png)
 
 With improvements on strokes for a more artistic rendering:
-![alt](url)
+![alt](FE Mar26.png)
 
 
 Stroke rendering: extrusion of point P: P0 = P +- 1/2 N (V . W), then path perturbation - next step, based on M.  P.  Salisbury,  S.  E.  Anderson,  R.  Barzel,  and D. H. Salesin.  Interactive pen-and-ink illustration. In Proc. of SIGGRAPH ’94, pages 101–108, 1994. 
